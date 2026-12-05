@@ -24,5 +24,18 @@
     "strike": 247.5,
     "ref": "open",
     "lmt_prc": 1.94
+  },
+  {
+    "id": "amzn-csp-2026-12-07",
+    "for": "2026-12-07",
+    "order_type": "lmt",
+    "action": "SHT",
+    "qty": 1,
+    "underlying": 3691937,
+    "contract": "put",
+    "expiry": "2026-12-11",
+    "strike": 250,
+    "ref": "open",
+    "lmt_prc": 2.34
   }
 ]
