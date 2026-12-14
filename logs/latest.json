@@ -1,8 +1,8 @@
 {
-  "run_at_et": "2026-12-13 12:15",
+  "run_at_et": "2026-12-14 13:51",
   "last_session": "2026-12-11",
-  "for": "2026-12-14",
-  "first_of_week": true,
+  "for": "2026-12-15",
+  "first_of_week": false,
   "positions_source": null,
   "book": {
     "shares": 0,
@@ -13,9 +13,9 @@
     "cash": null
   },
   "state": "CASH",
-  "action": "put",
-  "qty": 1,
-  "reason": "book is cash; write a cash-secured put",
+  "action": null,
+  "qty": 0,
+  "reason": "not the first session of the week; the wheel only opens options on the week's first session",
   "ticker": "AMZN",
   "conid": 3691937,
   "spot": 252.39,
@@ -36,9 +36,9 @@
       "mid": 3.3,
       "bar_date": "2026-12-11",
       "iv": 0.3959,
-      "delta": -0.3076,
-      "model_px": 2.1064,
-      "limit": 2.1
+      "delta": -0.2838,
+      "model_px": 1.6299,
+      "limit": 1.62
     },
     "call": {
       "ric": "AMZNL182625750.U",
@@ -50,26 +50,12 @@
       "mid": 3.03,
       "bar_date": "2026-12-11",
       "iv": 0.3637,
-      "delta": 0.3097,
-      "model_px": 1.8727,
-      "limit": 1.87
+      "delta": 0.2803,
+      "model_px": 1.4208,
+      "limit": 1.42
     }
   },
-  "orders_tonight": [
-    {
-      "id": "amzn-csp-2026-12-14",
-      "for": "2026-12-14",
-      "order_type": "lmt",
-      "action": "SHT",
-      "qty": 1,
-      "underlying": 3691937,
-      "contract": "put",
-      "expiry": "2026-12-18",
-      "strike": 247.5,
-      "ref": "open",
-      "lmt_prc": 2.1
-    }
-  ],
+  "orders_tonight": [],
   "open_orders_count": 4,
   "chain": [
     {
@@ -82,8 +68,8 @@
       "mid": 8.475,
       "bar_date": "2026-12-11",
       "iv": 0.4042,
-      "delta": 0.6891,
-      "model_px": 7.1753
+      "delta": 0.7125,
+      "model_px": 6.6607
     },
     {
       "ric": "AMZNL182625000.U",
@@ -95,8 +81,8 @@
       "mid": 6.675,
       "bar_date": "2026-12-11",
       "iv": 0.3814,
-      "delta": 0.6059,
-      "model_px": 5.3699
+      "delta": 0.6184,
+      "model_px": 4.8372
     },
     {
       "ric": "AMZNL182625250.U",
@@ -108,8 +94,8 @@
       "mid": 5.25,
       "bar_date": "2026-12-11",
       "iv": 0.374,
-      "delta": 0.5076,
-      "model_px": 3.9392
+      "delta": 0.5053,
+      "model_px": 3.3983
     },
     {
       "ric": "AMZNL182625500.U",
@@ -121,8 +107,8 @@
       "mid": 4.075,
       "bar_date": "2026-12-11",
       "iv": 0.3711,
-      "delta": 0.4072,
-      "model_px": 2.8042
+      "delta": 0.3898,
+      "model_px": 2.2871
     },
     {
       "ric": "AMZNL182625750.U",
@@ -134,8 +120,8 @@
       "mid": 3.03,
       "bar_date": "2026-12-11",
       "iv": 0.3637,
-      "delta": 0.3097,
-      "model_px": 1.8727
+      "delta": 0.2803,
+      "model_px": 1.4208
     },
     {
       "ric": "AMZNL182626000.U",
@@ -147,8 +133,8 @@
       "mid": 2.215,
       "bar_date": "2026-12-11",
       "iv": 0.3597,
-      "delta": 0.2239,
-      "model_px": 1.2047
+      "delta": 0.188,
+      "model_px": 0.8364
     },
     {
       "ric": "AMZNL182626250.U",
@@ -160,8 +146,8 @@
       "mid": 1.57,
       "bar_date": "2026-12-11",
       "iv": 0.3557,
-      "delta": 0.1526,
-      "model_px": 0.7339
+      "delta": 0.1166,
+      "model_px": 0.4575
     },
     {
       "ric": "AMZNL182626500.U",
@@ -173,8 +159,8 @@
       "mid": 1.08,
       "bar_date": "2026-12-11",
       "iv": 0.3521,
-      "delta": 0.098,
-      "model_px": 0.4232
+      "delta": 0.0666,
+      "model_px": 0.2322
     },
     {
       "ric": "AMZNL182626750.U",
@@ -186,8 +172,8 @@
       "mid": 0.73,
       "bar_date": "2026-12-11",
       "iv": 0.3502,
-      "delta": 0.0598,
-      "model_px": 0.2348
+      "delta": 0.0355,
+      "model_px": 0.1115
     },
     {
       "ric": "AMZNL182627000.U",
@@ -199,8 +185,8 @@
       "mid": 0.485,
       "bar_date": "2026-12-11",
       "iv": 0.3495,
-      "delta": 0.0348,
-      "model_px": 0.1255
+      "delta": 0.0177,
+      "model_px": 0.0507
     },
     {
       "ric": "AMZNL182627250.U",
@@ -212,8 +198,8 @@
       "mid": 0.335,
       "bar_date": "2026-12-11",
       "iv": 0.3537,
-      "delta": 0.0206,
-      "model_px": 0.0702
+      "delta": 0.009,
+      "model_px": 0.0242
     },
     {
       "ric": "AMZNL182627500.U",
@@ -225,8 +211,8 @@
       "mid": 0.22,
       "bar_date": "2026-12-11",
       "iv": 0.3551,
-      "delta": 0.0114,
-      "model_px": 0.0362
+      "delta": 0.0042,
+      "model_px": 0.0104
     },
     {
       "ric": "AMZNL182627750.U",
@@ -238,8 +224,8 @@
       "mid": 0.155,
       "bar_date": "2026-12-11",
       "iv": 0.3619,
-      "delta": 0.0067,
-      "model_px": 0.0205
+      "delta": 0.0021,
+      "model_px": 0.005
     },
     {
       "ric": "AMZNL182628000.U",
@@ -251,8 +237,8 @@
       "mid": 0.12,
       "bar_date": "2026-12-11",
       "iv": 0.3741,
-      "delta": 0.0044,
-      "model_px": 0.0134
+      "delta": 0.0012,
+      "model_px": 0.0029
     },
     {
       "ric": "AMZNL182628250.U",
@@ -264,8 +250,8 @@
       "mid": 0.085,
       "bar_date": "2026-12-11",
       "iv": 0.3806,
-      "delta": 0.0026,
-      "model_px": 0.0076
+      "delta": 0.0006,
+      "model_px": 0.0014
     },
     {
       "ric": "AMZNL182628500.U",
@@ -277,8 +263,8 @@
       "mid": 0.075,
       "bar_date": "2026-12-11",
       "iv": 0.3988,
-      "delta": 0.002,
-      "model_px": 0.006
+      "delta": 0.0004,
+      "model_px": 0.001
     },
     {
       "ric": "AMZNL182629000.U",
@@ -290,8 +276,8 @@
       "mid": 0.05,
       "bar_date": "2026-12-11",
       "iv": 0.4244,
-      "delta": 0.001,
-      "model_px": 0.003
+      "delta": 0.0002,
+      "model_px": 0.0004
     },
     {
       "ric": "AMZNX182621500.U",
@@ -303,8 +289,8 @@
       "mid": 0.13,
       "bar_date": "2026-12-11",
       "iv": 0.5637,
-      "delta": -0.0029,
-      "model_px": 0.0135
+      "delta": -0.0008,
+      "model_px": 0.0027
     },
     {
       "ric": "AMZNX182622000.U",
@@ -316,8 +302,8 @@
       "mid": 0.19,
       "bar_date": "2026-12-11",
       "iv": 0.5251,
-      "delta": -0.0056,
-      "model_px": 0.0255
+      "delta": -0.0018,
+      "model_px": 0.0063
     },
     {
       "ric": "AMZNX182622250.U",
@@ -329,8 +315,8 @@
       "mid": 0.26,
       "bar_date": "2026-12-11",
       "iv": 0.5168,
-      "delta": -0.009,
-      "model_px": 0.042
+      "delta": -0.0033,
+      "model_px": 0.0119
     },
     {
       "ric": "AMZNX182622500.U",
@@ -342,8 +328,8 @@
       "mid": 0.31,
       "bar_date": "2026-12-11",
       "iv": 0.4954,
-      "delta": -0.0123,
-      "model_px": 0.0566
+      "delta": -0.0048,
+      "model_px": 0.0175
     },
     {
       "ric": "AMZNX182622750.U",
@@ -355,8 +341,8 @@
       "mid": 0.38,
       "bar_date": "2026-12-11",
       "iv": 0.4762,
-      "delta": -0.0172,
-      "model_px": 0.0792
+      "delta": -0.0075,
+      "model_px": 0.0271
     },
     {
       "ric": "AMZNX182623000.U",
@@ -368,8 +354,8 @@
       "mid": 0.505,
       "bar_date": "2026-12-11",
       "iv": 0.4651,
-      "delta": -0.0261,
-      "model_px": 0.1242
+      "delta": -0.0128,
+      "model_px": 0.0482
     },
     {
       "ric": "AMZNX182623250.U",
@@ -381,8 +367,8 @@
       "mid": 0.66,
       "bar_date": "2026-12-11",
       "iv": 0.4525,
-      "delta": -0.0388,
-      "model_px": 0.1895
+      "delta": -0.0212,
+      "model_px": 0.0825
     },
     {
       "ric": "AMZNX182623500.U",
@@ -394,8 +380,8 @@
       "mid": 0.86,
       "bar_date": "2026-12-11",
       "iv": 0.4399,
-      "delta": -0.0568,
-      "model_px": 0.2867
+      "delta": -0.0346,
+      "model_px": 0.1394
     },
     {
       "ric": "AMZNX182623750.U",
@@ -407,8 +393,8 @@
       "mid": 1.135,
       "bar_date": "2026-12-11",
       "iv": 0.4295,
-      "delta": -0.0832,
-      "model_px": 0.4389
+      "delta": -0.056,
+      "model_px": 0.2379
     },
     {
       "ric": "AMZNX182624000.U",
@@ -420,8 +406,8 @@
       "mid": 1.485,
       "bar_date": "2026-12-11",
       "iv": 0.4188,
-      "delta": -0.1191,
-      "model_px": 0.6597
+      "delta": -0.088,
+      "model_px": 0.3955
     },
     {
       "ric": "AMZNX182624250.U",
@@ -433,8 +419,8 @@
       "mid": 1.97,
       "bar_date": "2026-12-11",
       "iv": 0.4119,
-      "delta": -0.169,
-      "model_px": 1.0012
+      "delta": -0.1362,
+      "model_px": 0.661
     },
     {
       "ric": "AMZNX182624500.U",
@@ -446,8 +432,8 @@
       "mid": 2.565,
       "bar_date": "2026-12-11",
       "iv": 0.4039,
-      "delta": -0.2316,
-      "model_px": 1.4701
+      "delta": -0.2009,
+      "model_px": 1.0563
     },
     {
       "ric": "AMZNX182624750.U",
@@ -459,8 +445,8 @@
       "mid": 3.3,
       "bar_date": "2026-12-11",
       "iv": 0.3959,
-      "delta": -0.3076,
-      "model_px": 2.1064
+      "delta": -0.2838,
+      "model_px": 1.6299
     },
     {
       "ric": "AMZNX182625000.U",
@@ -472,8 +458,8 @@
       "mid": 4.275,
       "bar_date": "2026-12-11",
       "iv": 0.3939,
-      "delta": -0.3969,
-      "model_px": 3.004
+      "delta": -0.3848,
+      "model_px": 2.479
     },
     {
       "ric": "AMZNX182625250.U",
@@ -485,8 +471,8 @@
       "mid": 5.35,
       "bar_date": "2026-12-11",
       "iv": 0.3863,
-      "delta": -0.4922,
-      "model_px": 4.0752
+      "delta": -0.4945,
+      "model_px": 3.5428
     },
     {
       "ric": "AMZNX182625500.U",
@@ -498,8 +484,8 @@
       "mid": 6.575,
       "bar_date": "2026-12-11",
       "iv": 0.3764,
-      "delta": -0.5913,
-      "model_px": 5.3641
+      "delta": -0.6085,
+      "model_px": 4.8653
     }
   ]
 }
