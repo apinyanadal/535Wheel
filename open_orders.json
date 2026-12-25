@@ -73,8 +73,8 @@
     "underlying": 3691937,
     "contract": "put",
     "expiry": "2026-12-31",
-    "strike": 270,
+    "strike": 272.5,
     "ref": "open",
-    "lmt_prc": 0.97
+    "lmt_prc": 1.28
   }
 ]

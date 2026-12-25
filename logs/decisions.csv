@@ -22,4 +22,4 @@ for,run_at_et,last_session,first_of_week,state,action,spot,expiry,put_strike,put
 2026-12-22,2026-12-21 05:17,2026-12-18,False,CASH,none,264.38,2026-12-24,262.5,-0.3484,1.2,267.5,0.2842,0.91,,not the first session of the week; the wheel only opens options on the week's first session
 2026-12-23,2026-12-22 04:57,2026-12-21,False,CASH,none,269.62,2026-12-24,267.5,-0.2937,0.75,270.0,0.4673,1.4,,not the first session of the week; the wheel only opens options on the week's first session
 2026-12-24,2026-12-23 04:43,2026-12-22,False,CASH,none,272.83,2026-12-31,267.5,-0.2838,1.81,277.5,0.3271,2.0,,not the first session of the week; the wheel only opens options on the week's first session
-2026-12-28,2026-12-24 04:59,2026-12-23,True,CASH,put,273.24,2026-12-31,270.0,-0.2756,0.97,277.5,0.2276,0.71,amzn-csp-2026-12-28,book is cash; write a cash-secured put
+2026-12-28,2026-12-25 05:03,2026-12-24,True,CASH,put,274.21,2026-12-31,272.5,-0.3604,1.28,277.5,0.2745,0.87,amzn-csp-2026-12-28,book is cash; write a cash-secured put
